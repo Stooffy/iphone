@@ -16,8 +16,8 @@ export function Header() {
             ☕
           </div>
           <div>
-            <div className="text-lg font-black tracking-wide">Coffee Atelier</div>
-            <div className="text-xs text-stone-400">specialty coffee & desserts</div>
+            <div className="text-lg font-black tracking-wide">Кофейня</div>
+            <div className="text-xs text-stone-400">Кофе и не только</div>
           </div>
         </Link>
 

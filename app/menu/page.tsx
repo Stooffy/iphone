@@ -8,7 +8,6 @@ export default function MenuPage() {
       <SectionHeading
         kicker="меню"
         title="Напитки, десерты и красивые сочетания"
-        text="Страница меню включает карточки блюд и напитков с названием, ценой, кратким описанием и переходом на страницу конкретной позиции."
       />
 
       <div className="mt-8 grid gap-8 md:grid-cols-2 xl:grid-cols-3">

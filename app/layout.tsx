@@ -5,7 +5,7 @@ import { Footer } from "../components/Footer";
 
 export const metadata: Metadata = {
   title: "Coffee Atelier",
-  description: "Прототип красивого сайта кофейни на Next.js и Tailwind CSS",
+  description: "",
 };
 
 export default function RootLayout({

@@ -3,7 +3,7 @@ export function Footer() {
     <footer className="border-t border-white/10 bg-black/20">
       <div className="container-main grid gap-8 py-10 md:grid-cols-3">
         <div>
-          <h3 className="mb-3 text-lg font-bold">Coffee Atelier</h3>
+          <h3 className="mb-3 text-lg font-bold">Кофейня</h3>
           <p className="text-sm text-stone-300">
             Современная кофейня с красивой подачей, атмосферным интерьером и авторскими напитками.
           </p>

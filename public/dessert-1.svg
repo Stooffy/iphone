@@ -1,0 +1,10 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#1C120F"/>
+<circle cx="650" cy="120" r="84" fill="#F43F5E" fill-opacity="0.20"/>
+<path d="M220 360C220 360 320 250 450 250C540 250 600 290 640 360H220Z" fill="#FFF7ED"/>
+<path d="M260 360H602V402C602 418 589 430 573 430H289C273 430 260 418 260 402V360Z" fill="#E7E5E4"/>
+<circle cx="420" cy="280" r="18" fill="#E11D48"/>
+<circle cx="456" cy="300" r="16" fill="#BE123C"/>
+<circle cx="388" cy="308" r="16" fill="#FB7185"/>
+<text x="400" y="510" text-anchor="middle" fill="#FFF7ED" font-size="44" font-family="Arial" font-weight="700">Ягодный чизкейк</text>
+</svg>

@@ -11,7 +11,7 @@ export type MenuItem = {
 export const menuItems: MenuItem[] = [
   {
     slug: "signature-latte",
-    name: "Signature Latte",
+    name: "Фирменное Латте",
     price: "340 ₽",
     shortDescription: "Нежный латте с мягкой карамельной пенкой и фирменной подачей.",
     description:
@@ -56,7 +56,7 @@ export const menuItems: MenuItem[] = [
   {
     slug: "almond-croissant",
     name: "Миндальный круассан",
-    price: "270 ₽",
+    price: "270₽",
     shortDescription: "Хрустящая выпечка с миндальной начинкой и румяной корочкой.",
     description:
       "Свежий слоёный круассан с миндальным кремом и лёгкой сладостью. Отлично подходит к утреннему кофе и выглядит очень аппетитно.",

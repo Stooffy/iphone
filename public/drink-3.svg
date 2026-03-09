@@ -1,0 +1,8 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#140F0C"/>
+<circle cx="662" cy="110" r="88" fill="#FDE68A" fill-opacity="0.23"/>
+<rect x="250" y="130" width="220" height="290" rx="38" fill="#FFF7ED"/>
+<ellipse cx="360" cy="180" rx="84" ry="22" fill="#A16207"/>
+<path d="M470 210H532C570 210 602 242 602 280C602 318 570 350 532 350H490" stroke="#FFF7ED" stroke-width="24" stroke-linecap="round"/>
+<text x="400" y="512" text-anchor="middle" fill="#FFF7ED" font-size="44" font-family="Arial" font-weight="700">Ванильный раф</text>
+</svg>

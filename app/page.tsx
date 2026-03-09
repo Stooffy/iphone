@@ -16,14 +16,12 @@ export default function HomePage() {
       <section className="container-main py-14 sm:py-20">
         <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="space-y-8 animate-fadeUp">
-            <div className="section-kicker">coffee • desserts • atmosphere</div>
-            <h1 className="max-w-3xl text-5xl font-black leading-tight sm:text-6xl xl:text-7xl">
+            <div className="section-kicker">кофе • десерты • атмосфера</div>
+            <h1 className="max-w-3xl text-5xl font-black leading-tight sm:text-6xl xl:text-5xl">
               Кофейня с тёплой атмосферой и подачей, которую хочется запомнить
             </h1>
             <p className="max-w-2xl text-lg leading-8 text-stone-300">
-              Coffee Atelier — это современный лендинг кофейни в премиальном стиле:
-              крупный первый экран, красивые фото, мягкие карточки, анимированные круглые кнопки
-              и удобные страницы меню, как требовалось в задании.
+             Небольшая уютная кофейня, где можно отдохнуть от городской суеты и насладиться ароматным кофе. В меню — классические и авторские напитки, свежая выпечка и приятная атмосфера для встреч, работы или спокойного отдыха. Здесь всегда тепло, вкусно и по-домашнему уютно. ☕
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -77,9 +75,9 @@ export default function HomePage() {
               <div className="glass-card flex items-center justify-center rounded-[26px] p-6">
                 <div className="text-center">
                   <div className="mb-3 text-5xl animate-floaty">☕</div>
-                  <h2 className="mb-2 text-2xl font-black">Signature mood</h2>
+                  <h2 className="mb-2 text-2xl font-black">Вкусное кофе</h2>
                   <p className="text-sm text-stone-300">
-                    Тёплая палитра, крупные фото и мягкая анимация делают лендинг живым.
+                    Наверное
                   </p>
                 </div>
               </div>
@@ -92,7 +90,6 @@ export default function HomePage() {
         <SectionHeading
           kicker="популярное"
           title="Самые заметные позиции меню"
-          text="Карточки сделаны с фото, ценой, названием и коротким описанием, а каждая позиция ведёт на отдельную страницу блюда."
         />
         <div className="mt-8 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
           {menuItems.slice(0, 3).map((item) => (
@@ -107,8 +104,7 @@ export default function HomePage() {
             <div className="section-kicker">о пространстве</div>
             <h2 className="section-title mb-4">Не просто кофе, а полноценная атмосфера</h2>
             <p className="mb-5 text-lg leading-8 text-stone-300">
-              Сайт оформлен как современный лендинг кофейни: крупные визуальные блоки,
-              приятные отступы, тёплые оттенки, стеклянные карточки и акцент на эстетичную подачу.
+              Вы можете собраться с друзьями и выпить,естественно кофе,хотя еда тут тоже присутствует,также можете прочитать о нас чуть больше по ссылке ниже ╙
             </p>
             <Link href="/about" className="pill-btn-primary">
               Подробнее о кофейне
@@ -123,36 +119,10 @@ export default function HomePage() {
                   alt={`Галерея ${index + 1}`}
                   width={700}
                   height={900}
-                  className="h-[260px] w-full object-cover transition duration-500 hover:scale-105"
+                  className="h-[480px] w-full object-cover transition duration-500 hover:scale-105"
                 />
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="container-main py-10 pb-16">
-        <div className="grid gap-8 lg:grid-cols-3">
-          <div className="glass-card p-8">
-            <div className="mb-4 text-4xl">✨</div>
-            <h3 className="mb-3 text-2xl font-black">Красивый первый экран</h3>
-            <p className="text-stone-300">
-              Большой hero-блок с крупным текстом, кнопками и фотографиями создаёт нужное первое впечатление.
-            </p>
-          </div>
-          <div className="glass-card p-8">
-            <div className="mb-4 text-4xl">🟠</div>
-            <h3 className="mb-3 text-2xl font-black">Круглые кнопки</h3>
-            <p className="text-stone-300">
-              Все основные кнопки закруглены и имеют hover-анимацию: движение, свечение и изменение цвета.
-            </p>
-          </div>
-          <div className="glass-card p-8">
-            <div className="mb-4 text-4xl">📍</div>
-            <h3 className="mb-3 text-2xl font-black">Готовые страницы</h3>
-            <p className="text-stone-300">
-              В проекте есть главная, меню, страница блюда, о нас, где нас найти, а также шапка и подвал.
-            </p>
           </div>
         </div>
       </section>

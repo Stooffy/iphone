@@ -1,0 +1,8 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#1C140F"/>
+<circle cx="640" cy="120" r="86" fill="#F59E0B" fill-opacity="0.25"/>
+<rect x="240" y="130" width="240" height="290" rx="30" fill="#FFF7ED"/>
+<path d="M480 205H540C582 205 616 239 616 281C616 323 582 357 540 357H498" stroke="#FFF7ED" stroke-width="24" stroke-linecap="round"/>
+<ellipse cx="360" cy="170" rx="90" ry="24" fill="#7C2D12"/>
+<text x="400" y="510" text-anchor="middle" fill="#FFF7ED" font-size="44" font-family="Arial" font-weight="700">Карамельный латте</text>
+</svg>

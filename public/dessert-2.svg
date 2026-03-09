@@ -1,0 +1,7 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#1A120D"/>
+<circle cx="160" cy="120" r="84" fill="#F59E0B" fill-opacity="0.18"/>
+<path d="M210 360C270 260 360 220 480 240C560 252 620 290 650 360C560 392 432 412 210 360Z" fill="#F59E0B"/>
+<path d="M246 340C292 278 378 248 472 260C526 268 578 292 616 338C528 360 420 376 246 340Z" fill="#FDBA74"/>
+<text x="400" y="510" text-anchor="middle" fill="#FFF7ED" font-size="40" font-family="Arial" font-weight="700">Миндальный круассан</text>
+</svg>

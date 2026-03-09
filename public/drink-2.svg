@@ -1,0 +1,8 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#18120D"/>
+<circle cx="160" cy="120" r="86" fill="#FB923C" fill-opacity="0.22"/>
+<rect x="240" y="140" width="240" height="270" rx="32" fill="#FAFAF9"/>
+<path d="M480 220H536C576 220 608 252 608 292C608 332 576 364 536 364H500" stroke="#FAFAF9" stroke-width="24" stroke-linecap="round"/>
+<ellipse cx="360" cy="190" rx="92" ry="24" fill="#3F2A1D"/>
+<text x="400" y="510" text-anchor="middle" fill="#FFF7ED" font-size="46" font-family="Arial" font-weight="700">Флэт уайт</text>
+</svg>

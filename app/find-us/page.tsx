@@ -7,7 +7,6 @@ export default function FindUsPage() {
       <SectionHeading
         kicker="где нас найти"
         title="Контакты, часы работы и карта"
-        text="По заданию здесь есть адрес, время работы, контактная информация и заглушка под карту."
       />
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
@@ -35,14 +34,15 @@ export default function FindUsPage() {
         </div>
 
         <div className="glass-card overflow-hidden p-4">
-          <div className="grid h-full min-h-[420px] place-items-center rounded-[26px] border border-dashed border-white/15 bg-[radial-gradient(circle_at_top,_rgba(253,230,138,0.16),_transparent_28%),linear-gradient(180deg,_rgba(255,255,255,0.07),_rgba(255,255,255,0.03))] text-center">
-            <div className="px-6">
-              <div className="mb-4 text-6xl animate-floaty">📍</div>
-              <h2 className="mb-3 text-3xl font-black">Заглушка под карту</h2>
-              <p className="mx-auto max-w-md text-lg leading-8 text-stone-300">
-                При желании сюда легко можно вставить iframe-карту, но уже сейчас блок выглядит законченно и красиво.
-              </p>
-            </div>
+          <div className="overflow-hidden rounded-[26px] border border-white/10">
+            <iframe
+              src="https://yandex.com/map-widget/v1/?ll=37.612178%2C55.691136&mode=whatshere&whatshere%5Bpoint%5D=37.611829%2C55.691191&whatshere%5Bzoom%5D=17&z=18.4"
+              width="100%"
+              height="420"
+              frameBorder="0"
+              allowFullScreen={true}
+              style={{ position: "relative" }}
+            ></iframe>
           </div>
         </div>
       </div>
